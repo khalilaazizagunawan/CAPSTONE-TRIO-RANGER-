@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'Inter', sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; }
+body { @apply bg-[#f0f8f3] text-slate-800 antialiased; }
+h1,h2,h3,h4 { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+button,a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #a3e635; color: #043927; }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: #eaf3ed; }
+::-webkit-scrollbar-thumb { background: #9db9a8; border: 2px solid #eaf3ed; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #56836a; }
